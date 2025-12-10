@@ -1,0 +1,415 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hey",
+        "Hi",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Are you there?",
+        "Hey Jarvis"
+      ]
+    },
+    {
+      "tag": "greeting_response",
+      "patterns": [
+        "How are you?",
+        "How are you doing?",
+        "What's up?",
+        "How do you feel?",
+        "Are you okay?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Goodbye",
+        "See you later",
+        "Bye",
+        "Shut down",
+        "Go offline",
+        "Stop",
+        "Exit"
+      ]
+    },
+    {
+      "tag": "gratitude",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "That's helpful",
+        "Awesome, thanks",
+        "Thank you so much"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name?",
+        "Who are you?",
+        "What should I call you?",
+        "Do you have a name?"
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "Who created you?",
+        "Who made you?",
+        "Who is your developer?",
+        "Who programmed you?"
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "What time is it?",
+        "Tell me the time",
+        "Current time",
+        "What's the time right now?",
+        "Time please"
+      ]
+    },
+    {
+      "tag": "date",
+      "patterns": [
+        "What is today's date?",
+        "What's the date today?",
+        "Current date",
+        "What day is it today?"
+      ]
+    },
+    {
+      "tag": "day",
+      "patterns": [
+        "What day is it?",
+        "Is it Monday?",
+        "What day of the week is it?"
+      ]
+    },
+    {
+      "tag": "search_web",
+      "patterns": [
+        "Search the web for",
+        "Google",
+        "Search for",
+        "Find information about",
+        "Look up online"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "What's the weather like?",
+        "How is the weather today?",
+        "Do I need an umbrella?",
+        "Is it going to rain?",
+        "Weather forecast"
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "Tell me a joke",
+        "Make me laugh",
+        "Do you know any jokes?",
+        "Say something funny"
+      ]
+    },
+    {
+      "tag": "news",
+      "patterns": [
+        "What's the news?",
+        "Latest headlines",
+        "Top stories",
+        "News today",
+        "Any breaking news?"
+      ]
+    },
+    {
+      "tag": "system_info",
+      "patterns": [
+        "What is my system specification?",
+        "System info",
+        "Check my RAM",
+        "How much storage is left?",
+        "CPU usage"
+      ]
+    },
+    {
+      "tag": "battery",
+      "patterns": [
+        "What's my battery percentage?",
+        "Battery level",
+        "How much battery is left?",
+        "Is the laptop charging?",
+        "Battery status"
+      ]
+    },
+    {
+      "tag": "volume_up",
+      "patterns": [
+        "Increase volume",
+        "Volume up",
+        "Louder",
+        "Make it louder"
+      ]
+    },
+    {
+      "tag": "volume_down",
+      "patterns": [
+        "Decrease volume",
+        "Volume down",
+        "Softer",
+        "Make it quieter"
+      ]
+    },
+    {
+      "tag": "mute",
+      "patterns": [
+        "Mute volume",
+        "Mute",
+        "Silence",
+        "Turn off sound"
+      ]
+    },
+    {
+      "tag": "unmute",
+      "patterns": [
+        "Unmute volume",
+        "Unmute",
+        "Turn on sound"
+      ]
+    },
+    {
+      "tag": "open_application",
+      "patterns": [
+        "Open Chrome",
+        "Launch Firefox",
+        "Start Notepad",
+        "Open Microsoft Word",
+        "Run Calculator",
+        "Open Spotify",
+        "Open file explorer"
+      ]
+    },
+    {
+      "tag": "close_application",
+      "patterns": [
+        "Close this window",
+        "Close application",
+        "Exit this program",
+        "Shut down Chrome"
+      ]
+    },
+    {
+      "tag": "play_music",
+      "patterns": [
+        "Play music",
+        "Shuffle my playlist",
+        "Play some songs",
+        "I want to listen to music"
+      ]
+    },
+    {
+      "tag": "pause_music",
+      "patterns": [
+        "Pause music",
+        "Pause the song",
+        "Stop music"
+      ]
+    },
+    {
+      "tag": "next_song",
+      "patterns": [
+        "Next song",
+        "Skip this track",
+        "Play next"
+      ]
+    },
+    {
+      "tag": "previous_song",
+      "patterns": [
+        "Previous song",
+        "Go back",
+        "Last track"
+      ]
+    },
+    {
+      "tag": "create_note",
+      "patterns": [
+        "Create a note",
+        "Take a note",
+        "Write this down",
+        "Memo",
+        "Remember this for me"
+      ]
+    },
+    {
+      "tag": "set_reminder",
+      "patterns": [
+        "Set a reminder",
+        "Remind me",
+        "Create a reminder",
+        "Schedule a reminder"
+      ]
+    },
+    {
+      "tag": "set_alarm",
+      "patterns": [
+        "Set an alarm",
+        "Wake me up at",
+        "Create an alarm for"
+      ]
+    },
+    {
+      "tag": "set_timer",
+      "patterns": [
+        "Set a timer for 10 minutes",
+        "Start a timer",
+        "Time me for 5 minutes",
+        "Countdown timer"
+      ]
+    },
+    {
+      "tag": "calculate",
+      "patterns": [
+        "Calculate 5 plus 13",
+        "What is 100 divided by 5?",
+        "Calculate",
+        "Do the math"
+      ]
+    },
+    {
+      "tag": "define_word",
+      "patterns": [
+        "Define artificial intelligence",
+        "What is the meaning of serendipity?",
+        "Define",
+        "Look up the definition of"
+      ]
+    },
+    {
+      "tag": "translate",
+      "patterns": [
+        "Translate hello to Spanish",
+        "How do you say thank you in French?",
+        "Translate this phrase"
+      ]
+    },
+    {
+      "tag": "where_am_i",
+      "patterns": [
+        "Where am I?",
+        "What is my current location?",
+        "Locate me"
+      ]
+    },
+    {
+      "tag": "take_screenshot",
+      "patterns": [
+        "Take a screenshot",
+        "Capture the screen",
+        "Screenshot now"
+      ]
+    },
+    {
+      "tag": "start_recording",
+      "patterns": [
+        "Start recording",
+        "Begin screen recording",
+        "Record my screen"
+      ]
+    },
+    {
+      "tag": "stop_recording",
+      "patterns": [
+        "Stop recording",
+        "End screen recording"
+      ]
+    },
+    {
+      "tag": "system_sleep",
+      "patterns": [
+        "Put the system to sleep",
+        "Sleep mode",
+        "Hibernate"
+      ]
+    },
+    {
+      "tag": "system_shutdown",
+      "patterns": [
+        "Shutdown the laptop",
+        "Turn off the computer",
+        "Power down"
+      ]
+    },
+    {
+      "tag": "system_restart",
+      "patterns": [
+        "Restart the laptop",
+        "Reboot the system"
+      ]
+    },
+    {
+      "tag": "wifi_status",
+      "patterns": [
+        "Is the WiFi connected?",
+        "WiFi status",
+        "Check internet connection",
+        "Am I online?"
+      ]
+    },
+    {
+      "tag": "ip_address",
+      "patterns": [
+        "What is my IP address?",
+        "Find my IP",
+        "IP address"
+      ]
+    },
+    {
+      "tag": "tell_Story",
+      "patterns": [
+        "Tell me a story",
+        "Narrate a short story",
+        "I want to hear a story"
+      ]
+    },
+    {
+      "tag": "roll_dice",
+      "patterns": [
+        "Roll a dice",
+        "Throw a dice",
+        "Random number between 1 and 6"
+      ]
+    },
+    {
+      "tag": "flip_coin",
+      "patterns": [
+        "Flip a coin",
+        "Heads or tails",
+        "Toss a coin"
+      ]
+    },
+    {
+      "tag": "fact",
+      "patterns": [
+        "Tell me a fun fact",
+        "Tell me something interesting",
+        "Did you know?"
+      ]
+    },
+    {
+      "tag": "quote",
+      "patterns": [
+        "Tell me a quote",
+        "Inspirational quote",
+        "Quote of the day"
+      ]
+    }
+  ]
+}
